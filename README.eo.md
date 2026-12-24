@@ -11,6 +11,13 @@ programlingvo. Apo estas dosierujo kun kelkaj tekstaj dosieroj: sen C++, sen kom
 de la firmvaro. Unu komando sendas ĝin al la aparato per WiFi kaj malfermas ĝin. Vidu
 [Verki apon en Lua](#verki-apon-en-lua).
 
+<p>
+  <img src="docs/images/home-eo.png" width="24%" alt="Hejma ekrano kun la ikonoj Vetero, Sudoku kaj Agordoj">
+  <img src="docs/images/weather-eo.png" width="24%" alt="La apo Vetero: la nuna vetero, la venontaj horoj kaj sep tagoj">
+  <img src="docs/images/sudoku-eo.png" width="24%" alt="La apo Sudoku: komencita ludo">
+  <img src="docs/images/settings-eo.png" width="24%" alt="Agordoj">
+</p>
+
 - Hejma ekrano kun apikonoj, supra breto kun horloĝo, WiFi kaj baterio
 - Ses lingvoj: la angla (defaŭlta), Esperanto, la vjetnama, la ĉina simpligita, la ĉina tradicia kaj
   la korea
@@ -88,6 +95,8 @@ la komputilo devas esti en la sama reto.
 
 La aparato komence uzas la anglan. Tuŝu **Settings** en la hejma ekrano, poste la butonon sub
 **Language**, kaj elektu **Esperanto**. De nun tiu ekrano nomiĝas **Agordoj**.
+
+<img src="docs/images/languages.png" width="24%" alt="La listo de lingvoj">
 
 ### 6. Sendu la grandan tiparon
 

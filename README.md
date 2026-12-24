@@ -10,6 +10,13 @@ the SD card.
 learn. An app is a folder with a few text files: no C++, no compiling, no flashing. One command sends
 it to the device over WiFi and opens it. See [Write an app in Lua](#write-an-app-in-lua).
 
+<p>
+  <img src="docs/images/home.png" width="24%" alt="Home screen with the Weather, Sudoku and Settings icons">
+  <img src="docs/images/weather.png" width="24%" alt="Weather app: the weather now, the next hours and seven days">
+  <img src="docs/images/sudoku.png" width="24%" alt="Sudoku app: a puzzle in progress">
+  <img src="docs/images/settings.png" width="24%" alt="Settings">
+</p>
+
 - Home screen with app icons, top bar with clock, WiFi and battery
 - Six languages: English (default), Esperanto, Vietnamese, Simplified Chinese, Traditional
   Chinese, Korean
@@ -107,6 +114,8 @@ app's folder, or copy the folder to `/apoj/` on the SD card and restart the devi
 ### 7. Set the language and the time zone
 
 The language is in **Settings** on the device. The time zone is on <http://lernilo.local/>.
+
+<img src="docs/images/languages.png" width="24%" alt="The list of languages">
 
 ### If something goes wrong
 
