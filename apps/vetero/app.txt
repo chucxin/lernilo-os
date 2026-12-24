@@ -1,0 +1,8 @@
+name=Vetero
+name.en=Weather
+name.vi=Thời tiết
+name.zh-Hans=天气
+name.zh-Hant=天氣
+name.ko=날씨
+version=1.3
+order=30
